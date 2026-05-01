@@ -1,0 +1,45 @@
+.player{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.player-back {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    z-index: 100;
+    cursor: pointer;
+}
+
+.player-back img {
+    width: 45px;
+    transition: 0.3s;
+}
+
+.player-back img:hover {
+    transform: scale(1.1);
+}
+.player iframe{
+    border-radius: 10px;
+}
+.player-info{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
